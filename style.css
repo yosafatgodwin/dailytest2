@@ -1,0 +1,15 @@
+.h1{
+    color: white;
+    text-align: center;
+    text-size-adjust: BOLD;
+}
+
+.pre{
+    font-family: sans-serif;
+    color: greenyellow;
+    text-align: center ;
+}
+
+.body{
+    background-color: darkslateblue;
+}
